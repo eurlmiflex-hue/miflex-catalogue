@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarifs MIFLEX</title>
+<meta name="claude:search" content="Version en ligne du catalogue MIFLEX avec les prix publics HT, ouverte par les QR codes imprimés en haut de chaque page du catalogue. Chaque famille montre ses produits comme sur le papier, photo, description et références, avec le prix ajouté sur chaque ligne. On peut aussi chercher une référence MIFLEX ou un article et parcourir les univers.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--blue:#0B2A4A;--aqua:#18C5C9;--orange:#FF8A1E;--yellow:#FFC531;--bg:light-dark(#EEF3F6,#08111B);--card:light-dark(#fff,#0F1C2B);--ink:light-dark(#14202E,#E6EDF3);--mute:light-dark(#5B6B7C,#93A4B5);--line:light-dark(#DCE6EE,#1E2E40);--soft:light-dark(#F5F9FB,#132438);--head:light-dark(#0B2A4A,#9FE3E5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:Oswald,"Arial Narrow",sans-serif;margin:0;line-height:1.05}
+.wrap{max-width:1000px;margin:0 auto;padding:0 14px}
+button{font:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{background:var(--blue);color:#fff;border-bottom:6px solid var(--aqua)}
+.top .wrap{padding-block:14px 16px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.logo{font-size:24px;font-weight:600;letter-spacing:.5px;color:#fff;text-decoration:none}.logo span{color:var(--aqua)}
+.tel{color:var(--yellow);font-weight:700;text-decoration:none;white-space:nowrap}
+.top small{display:block;color:#AFC6DA;font-size:14px;margin-top:16px}
+.top h1{font-size:clamp(30px,7vw,44px)}
+.top p{margin:6px 0 0;color:#C8D8E6;font-size:14px}
+</style>
+<header class=top><div class=wrap>
+<div class=bar><a class=logo href="#" id=home>MI<span>FLEX</span></a><a class=tel href="tel:+33327626384">03 27 62 63 84</a></div>
+<small id=kick>Tarifs publics HT</small><h1 id=ttl>Catalogue & tarifs</h1>
+<p id=date>Chargement des tarifs…</p>
+</div></header>
+<style>
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tools .wrap{padding-block:10px;display:flex;gap:8px;align-items:center}
+#q{flex:1;font:16px "Source Sans 3",sans-serif;padding:10px 12px;min-height:44px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+#q:focus{outline:none;border-color:var(--aqua)}
+#back{min-height:44px;padding:0 14px;border:0;border-radius:10px;background:var(--blue);color:#fff;font-weight:600;white-space:nowrap}
+#back:focus-visible,.nav a:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+</style>
+<div class=tools><div class=wrap>
+<input id=q type=search placeholder="Réf. MIFLEX ou nom d'article" aria-label="Rechercher un article" autocomplete=off>
+<button id=back type=button hidden>Sommaire</button>
+</div></div>
+<style>
+main{padding-block:14px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:14px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.top2{display:grid;grid-template-columns:96px 1fr;gap:12px}
+figure{margin:0;width:96px;height:96px;border-radius:8px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid var(--line)}
+figure img{max-width:100%;max-height:100%;object-fit:contain}
+.card h3{font-size:19px;color:var(--head);font-weight:600;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14.5px}
+th{font:500 12.5px Oswald,sans-serif;text-align:left;color:#fff;background:var(--blue);padding:6px 7px}
+th:last-child,td.p{text-align:right}
+td{padding:7px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:var(--soft)}
+td.r{font-weight:700;color:var(--head);white-space:nowrap}
+td.u{color:var(--mute);white-space:nowrap;font-size:13px}
+td.p{font:700 16px Oswald,sans-serif;color:var(--ink);white-space:nowrap}
+td.p s{display:block;font:400 13px "Source Sans 3",sans-serif;color:var(--mute)}
+td.p em{display:block;font-style:normal;color:var(--orange)}
+tr.hit td{background:light-dark(#FFF3D6,#2A2410)}
+@media(max-width:480px){.u{display:none}td,th{padding:6px 4px}.top2{grid-template-columns:80px 1fr}figure{width:80px;height:80px}}
+.nav h2{font-size:22px;color:var(--head);font-weight:600;margin:18px 0 8px}
+.nav ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
+.nav a{display:flex;justify-content:space-between;gap:8px;min-height:48px;align-items:center;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--aqua);border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600}
+.nav a span{color:var(--mute);font-weight:400;font-size:13px;white-space:nowrap}
+.res h4{font:600 15px Oswald,sans-serif;color:var(--head);margin:16px 0 0}
+#msg{color:var(--mute);font-size:14px;margin:0 0 10px}
+</style>
+<main class=wrap><p id=msg></p><div id=view></div></main>
+<style>
+footer{background:var(--blue);color:#C8D8E6;font-size:14px}
+footer .wrap{padding-block:22px;display:grid;gap:6px}
+footer b{color:#fff;font:600 18px Oswald,sans-serif}
+footer a{color:var(--yellow)}
+</style>
+<footer><div class=wrap>
+<b>MIFLEX – équipement CHR, froid commercial et SAV</b>
+<span>Tél. 03 27 62 63 84 · 07 89 72 62 95 · infos@miflex.fr · <a href="https://www.miflex.fr">www.miflex.fr</a></span>
+<span>Showroom : 4 rue de la Liberté, 59132 Trélon</span>
+<span>Prix publics HT en euros, susceptibles d'évoluer. Livraison et installation sur devis. Photos non contractuelles.</span>
+</div></footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const eur=n=>n==null?'Prix sur demande':n.toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const today=new Date();const ymd=d=>{const [a,b,c]=d.split('/');return new Date(+c,b-1,+a)};
+let D,byId={},rows=[];const phCache={};
+fetch('tarifs.json').then(r=>r.json()).then(d=>{D=d;init()}).catch(()=>{$('#date').textContent='Les tarifs n\'ont pas pu être chargés. Appelez-nous au 03 27 62 63 84.'});
+function promoOf(ref){const p=D.promo[ref];if(!p)return null;if(p.du&&ymd(p.du)>today)return null;if(p.au&&ymd(p.au)<today)return null;return p}
+const price=r=>{const p=promoOf(r[0]);return p?`<s>${eur(r[3])}</s><em>${eur(p.p)}</em>`:eur(r[3])};
+const rowH=(r,hit)=>`<tr${hit?' class=hit':''}><td class=r>${E(r[0])}</td><td>${E(r[1])}</td><td class=u>${E(r[2])}</td><td class=p>${price(r)}</td></tr>`;
+const thead='<thead><tr><th>Réf.</th><th>Désignation</th><th class=u>Unité</th><th>Prix HT</th></tr></thead>';
+const card=(p,hitRef)=>`<article class=card><div class=top2><figure>${p.i?`<img data-k="${E(p.i)}" alt="">`:''}</figure><div><h3>${E(p.t)}</h3>${p.d?`<p>${E(p.d)}</p>`:''}</div></div><table>${thead}<tbody>${p.r.map(r=>rowH(r,r[0]===hitRef)).join('')}</tbody></table></article>`;
+function init(){
+  D.sec.forEach(s=>{byId[s.id]=s;s.p.forEach(p=>p.r.forEach(r=>rows.push({s,p,r,t:norm(r[0]+' '+r[1]+' '+p.t)})))});
+  $('#date').textContent='Prix publics HT en vigueur au '+D.date+'.';
+  let tm;$('#q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(search,150)});
+  $('#back').addEventListener('click',()=>{$('#q').value='';history.replaceState(null,'',location.pathname);home()});
+  $('#home').addEventListener('click',e=>{e.preventDefault();$('#q').value='';history.replaceState(null,'',location.pathname);home()});
+  addEventListener('hashchange',route);route();
+}
+function photos(ids){
+  ids.filter(id=>byId[id]&&byId[id].ph&&!phCache[id]).forEach(id=>{phCache[id]=fetch('ph/'+id+'.json').then(r=>r.json()).catch(()=>({}))});
+  ids.forEach(id=>phCache[id]&&phCache[id].then(m=>{document.querySelectorAll('img[data-k]').forEach(i=>{if(!i.src&&m[i.dataset.k])i.src=m[i.dataset.k]})}));
+}
+function route(){const id=decodeURIComponent(location.hash.slice(1));if(byId[id])show(id);else home()}
+function head(k,t){$('#kick').textContent=k;$('#ttl').textContent=t}
+function show(id){
+  const s=byId[id];head(D.univ[s.u]+' · '+s.f,s.s);$('#back').hidden=false;
+  $('#msg').textContent=s.p.reduce((n,p)=>n+p.r.length,0)+' articles · prix HT';
+  $('#view').innerHTML='<div class=grid>'+s.p.map(p=>card(p)).join('')+'</div>';
+  photos([id]);scrollTo(0,0);
+}
+function home(){
+  head('Tarifs publics HT','Catalogue & tarifs');$('#back').hidden=true;
+  $('#msg').textContent='Choisissez une famille, ou cherchez une référence.';
+  const us=[...new Set(D.sec.map(s=>s.u))];
+  $('#view').innerHTML='<div class=nav>'+us.map(u=>`<h2>${E(D.univ[u])}</h2><ul>${D.sec.filter(s=>s.u===u).map(s=>`<li><a href="#${E(s.id)}">${E(s.s)}<span>${s.p.reduce((n,p)=>n+p.r.length,0)} art.</span></a></li>`).join('')}</ul>`).join('')+'</div>';
+}
+function search(){
+  const q=norm($('#q').value.trim());if(!q){route();return}
+  const hits=rows.filter(x=>x.t.includes(q));$('#back').hidden=false;head('Recherche',$('#q').value.trim());
+  $('#msg').textContent=hits.length?(hits.length>60?'60 premiers résultats sur '+hits.length:hits.length+' résultat'+(hits.length>1?'s':'')):'Aucun article trouvé. Appelez-nous au 03 27 62 63 84, nous trouverons la référence.';
+  const seen=new Map();hits.slice(0,60).forEach(h=>{if(!seen.has(h.p))seen.set(h.p,h)});
+  $('#view').innerHTML='<div class="grid res">'+[...seen.values()].map(h=>`<div><h4>${E(h.s.s)}</h4>${card(h.p,hits.length<=60&&h.p.r.length>1?h.r[0]:'')}</div>`).join('')+'</div>';
+  photos([...new Set([...seen.values()].map(h=>h.s.id))]);
+}
+}
+</script>
+</body></html>

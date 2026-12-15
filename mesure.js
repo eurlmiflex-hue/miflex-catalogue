@@ -29,9 +29,19 @@
     gtag('event', 'clic_' + type, { lien: href, texte: texte, page: location.pathname });
   }, true);
 
+  // Metricool (statistiques web), chargé seulement après accord
+  function metricool() {
+    var m = document.createElement('script');
+    m.src = 'https://tracker.metricool.com/resources/be.js';
+    m.onload = function () { try { beTracker.t({ hash: '41688bdc98b20a1461c8761db0f738f8' }); } catch (e) {} };
+    document.head.appendChild(m);
+  }
+  if (choix === 'oui') metricool();
+
   function enregistrer(v) {
     try { localStorage.setItem(KEY, v); } catch (e) {}
     gtag('consent', 'update', { analytics_storage: v === 'oui' ? 'granted' : 'denied' });
+    if (v === 'oui') metricool();
     var b = document.getElementById('miflex-cookies'); if (b) b.remove();
   }
   function bandeau() {

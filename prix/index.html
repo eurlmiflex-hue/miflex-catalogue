@@ -107,7 +107,7 @@ function init(){
   addEventListener('hashchange',route);route();
 }
 function photos(ids){
-  ids.filter(id=>byId[id]&&byId[id].ph&&!phCache[id]).forEach(id=>{phCache[id]=fetch('ph/'+id+'.json').then(r=>r.json()).catch(()=>({}))});
+  ids.filter(id=>byId[id]&&!phCache[id]).forEach(id=>{phCache[id]=fetch('ph/'+id+'.json').then(r=>r.json()).catch(()=>({}))});
   ids.forEach(id=>phCache[id]&&phCache[id].then(m=>{document.querySelectorAll('img[data-k]').forEach(i=>{if(!i.src&&m[i.dataset.k])i.src=m[i.dataset.k]})}));
 }
 function route(){const id=decodeURIComponent(location.hash.slice(1));if(byId[id])show(id);else home()}
